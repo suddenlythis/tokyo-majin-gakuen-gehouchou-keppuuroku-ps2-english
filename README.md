@@ -119,9 +119,6 @@ so boot the game fresh instead.
 
 ## About this translation
 
-**The game is the authority.** Names, terms and facts come from the game's own script and its
-readings. Where the game differs from other versions or later works, the game wins.
-
 **Names and honorifics.** Japanese order, family name first, as in the English Kenpuchou, with the
 long vowels as Kenpuchou printed them: Hiyu Tatsuto, Houraiji Kyougo, Misato Aoi, Daigo Yuukei,
 Sakurai Kosuzu, Kozunu Tenkai. The honorifics stay (-dono, -sama, -san, -chan and the others),
