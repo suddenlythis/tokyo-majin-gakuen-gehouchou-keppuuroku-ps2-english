@@ -1,4 +1,4 @@
-# Installing Tokyo Majin Gakuen Gehouchou Keppuuroku, the English translation (v1.0)
+# Installing Tokyo Majin Gakuen Gehouchou Keppuuroku, the English translation (v1.0.1)
 
 The download contains only the changes to the game's disc image, not the game. You need your own
 disc image of Tokyo Majin Gakuen Gehouchou Keppuuroku (Japan), the Redump version.
@@ -27,7 +27,7 @@ disc image of Tokyo Majin Gakuen Gehouchou Keppuuroku (Japan), the Redump versio
 
 | File | What it is |
 |---|---|
-| `Gehouchou-Keppuuroku-EN-v1.0.xdelta` | The patch for the disc image |
+| `Gehouchou-Keppuuroku-EN-v1.0.1.xdelta` | The patch for the disc image |
 | `README.txt` | The release notes, with these steps |
 
 ## How to apply
@@ -35,14 +35,14 @@ disc image of Tokyo Majin Gakuen Gehouchou Keppuuroku (Japan), the Redump versio
 ### With Delta Patcher
 
 1. Original file = your Japanese `.iso`
-2. XDelta patch = `Gehouchou-Keppuuroku-EN-v1.0.xdelta`
+2. XDelta patch = `Gehouchou-Keppuuroku-EN-v1.0.1.xdelta`
 3. Tick Backup original file in the settings, then Apply patch.
 4. Rename the patched file to `Tokyo Majin Gakuen Gehouchou Keppuuroku (English).iso`.
 
 ### With the command line
 
 ```
-xdelta3 -d -s "Tokyo Majin Gakuen - Gehouchou Keppuuroku (Japan).iso" Gehouchou-Keppuuroku-EN-v1.0.xdelta "Tokyo Majin Gakuen Gehouchou Keppuuroku (English).iso"
+xdelta3 -d -s "Tokyo Majin Gakuen - Gehouchou Keppuuroku (Japan).iso" Gehouchou-Keppuuroku-EN-v1.0.1.xdelta "Tokyo Majin Gakuen Gehouchou Keppuuroku (English).iso"
 ```
 
 Open `Tokyo Majin Gakuen Gehouchou Keppuuroku (English).iso` in your emulator.
@@ -51,7 +51,7 @@ Open `Tokyo Majin Gakuen Gehouchou Keppuuroku (English).iso` in your emulator.
 
 | File | Size | SHA-1 after patching |
 |---|---|---|
-| `Tokyo Majin Gakuen Gehouchou Keppuuroku (English).iso` | 4,510,818,304 bytes | `dab7d67afa9cf9990d1e7c44a51b6198312cb64e` |
+| `Tokyo Majin Gakuen Gehouchou Keppuuroku (English).iso` | 4,510,814,208 bytes | `2764aa42695c791878995a66a3cd689698cb4358` |
 
 The patched image is larger than the original. Files that grew were moved to the end of the disc.
 

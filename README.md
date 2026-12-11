@@ -1,4 +1,4 @@
-# Tokyo Majin Gakuen Gehouchou Keppuuroku (PlayStation 2) English translation v1.0
+# Tokyo Majin Gakuen Gehouchou Keppuuroku (PlayStation 2) English translation v1.0.1
 
 An unofficial fan translation patch for **Tokyo Majin Gakuen Gehouchou Keppuuroku** (東京魔人學園外法帖血風録).
 It contains only the changes to the game's disc image, not the game. You need your own disc image
@@ -19,7 +19,7 @@ In the Yang chapter you fight for the shogunate, and in the Yin chapter you figh
 You choose which to play first with Begin Yang or Begin Yin on the
 title screen, then play the other, and the third chapter, Evil, brings both sides together.
 
-**[Download the patch (v1.0)](https://github.com/suddenlythis/tokyo-majin-gakuen-gehouchou-keppuuroku-ps2-english/releases/tag/v1.0)**
+**[Download the patch (v1.0.1)](https://github.com/suddenlythis/tokyo-majin-gakuen-gehouchou-keppuuroku-ps2-english/releases/tag/v1.0.1)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -187,7 +187,7 @@ which episode it happened.
 
 ## Technical
 
-- The patch changes one file, the disc image's `.iso`. The patched image is 4,510,818,304 bytes.
+- The patch changes one file, the disc image's `.iso`. The patched image is 4,510,814,208 bytes.
 - The patch is made against the image with the checksum in [INSTALL.md](INSTALL.md) and will not
   apply to any other file.
 - A save state made on the Japanese game keeps the old program and text in memory, so boot the game
@@ -197,6 +197,7 @@ which episode it happened.
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.1 | 2026-12-11 | Fixed the position of the dialogue options when buying and selling in shops. |
 | v1.0 | 2026-12-10 | First release. The whole game, story, battles, items, menus, pictures with text and movies |
 
 ---
